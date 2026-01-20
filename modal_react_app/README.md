@@ -85,6 +85,6 @@ The modal comes with a default clean style. However, you can easily override the
 ```
 
 ## Requirements
-
+* **node**: ^22.19.0 or higher
 * **React**: ^18.0.0 or higher
 * **React DOM**: ^18.0.0 or higher
