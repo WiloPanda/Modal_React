@@ -7,8 +7,8 @@
     "React"
   ],
   "description": "Modal component for React applications, designed for seamless integration and user-friendly interactions.",
-  "version": "0.1.7",
-  "url": "",
+  "version": "0.1.8",
+  "url": "https://github.com/WiloPanda/Modal_React",
   "type": "module",
   "main": "./dist/hrnet-modal.umd.js",
   "module": "./dist/hrnet-modal.es.js",
