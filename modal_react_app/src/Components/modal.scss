@@ -1,0 +1,63 @@
+@use "sass:color";
+
+$modal-bg-color: rgba(0, 0, 0, 0.75);
+$modal-content-bg: #fff;
+$modal-radius: 8px;
+$close-btn-color: #333;
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: $modal-bg-color;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-wrapper {
+    background-color: $modal-content-bg;
+    padding: 20px;
+    border-radius: $modal-radius;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    min-width: 300px;
+    max-width: 500px;
+    width: 100%;
+
+
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-close-btn {
+    color: white;
+    border: 1px solid black;
+    border-radius: 13px;
+    background-color: $close-btn-color;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &:hover {
+        background-color: color.adjust($close-btn-color, $lightness: -10%);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
